@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Restart – جديد من حياتك</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body class="light">
+  <div id="app">
+    <nav class="topnav">
+      <div class="container navinner">
+        <div class="brand">
+          <div class="logo">⟳</div>
+          <div class="brandtext">
+            <h1>Restart</h1>
+            <p class="tag">ابدأ من جديد، بهدوء وثقة</p>
+          </div>
+        </div>
+        <div class="navlinks">
+          <a href="#home" class="navlink">الرئيسية</a>
+          <a href="#features" class="navlink">المميزات</a>
+          <a href="#journey" class="navlink">رحلتك</a>
+          <a href="#journal" class="navlink">المفكرة</a>
+          <button id="themeToggle" class="iconbtn" aria-label="تبديل الوضع">🌓</button>
+          <button id="loginBtn" class="primary small">تسجيل / دخول</button>
+          <!-- <img src="My Prototype/logo/RestartLogo.png" alt=""> -->
+        </div>
+        <button id="hamb" class="hamb">☰</button>
+      </div>
+    </nav>
+
+    <!-- HERO - Fullscreen with stronger motion (CSS-based) -->
+    <header id="home" class="hero fullpage">
+      <div class="hero-inner container">
+        <div class="hero-left">
+          <h2 class="hero-title">ابدأي صفحة جديدة — خطوة بخطوة</h2>
+          <p class="hero-sub">منصة تفاعلية تساعدك تهدي، تنظمي يومك، وتبنِي ثقة حقيقية.</p>
+          <div class="hero-cta">
+            <button id="ctaStart" class="primary large">ابدئي الآن</button>
+            <a href="#features" class="ghost">اكتشفي المميزات</a>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="glass-card animated-card" id="floatingCard">
+            <h3>تحدي اليوم</h3>
+            <p>حط هدف صغير واحد وابدئي — خطوة صغيرة، فرق كبير.</p>
+            <div class="card-actions">
+              <button class="outline">شارك</button>
+              <button class="outline" id="saveSample">حفظ كعينة</button>
+            </div>
+          </div>
+          <div class="shapes">
+            <div class="shape s1"></div>
+            <div class="shape s2"></div>
+            <div class="shape s3"></div>
+          </div>
+        </div>
+      </div>
+      <div class="wave-divider"></div>
+    </header>
+
+    <!-- FEATURES -->
+    <section id="features" class="section padded">
+      <div class="container">
+        <h3 class="section-title">مميزات Restart</h3>
+        <div class="grid features-grid">
+          <div class="feature-card">
+            <h4>تحديات قابلة للتطبيق</h4>
+            <p>مهام يومية صغيرة بتدعم استمراريتك وتقلل التوتر.</p>
+          </div>
+          <div class="feature-card">
+            <h4>اختبارات سريعة</h4>
+            <p>استبيانات قصيرة بتعرفك على مستوى التوازن النفسي.</p>
+          </div>
+          <div class="feature-card">
+            <h4>مفكرة يومية</h4>
+            <p>سجّلي مشاعرك وتتبعي تقدمك بسهولة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY TIMELINE -->
+    <section id="journey" class="section padded alt">
+      <div class="container">
+        <h3 class="section-title">رحلتك</h3>
+        <div class="timeline">
+          <div class="step">اختبار توازن الضغط</div>
+          <div class="step">اختيار مسار التغيير</div>
+          <div class="step">بدء التحديات اليومية</div>
+          <div class="step">متابعة التطور</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNAL -->
+    <section id="journal" class="section padded">
+      <div class="container maxw">
+        <h3 class="section-title">المفكرة اليومية</h3>
+        <div id="journalArea" class="journal-area">
+          <div class="journal-controls">
+            <input id="noteTitle" placeholder="عنوان الملاحظة" />
+            <div class="controls-right">
+              <button id="saveNote" class="primary">حفظ الملاحظة</button>
+              <button id="clearNotes" class="outline">مسح الكل (محلي)</button>
+            </div>
+          </div>
+          <textarea id="noteBody" placeholder="اكتبي أفكارك أو مشاعرك هنا..."></textarea>
+          <div id="notesList" class="notes-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FOOTER -->
+    <footer id="cta" class="section padded cta-section alt">
+      <div class="container">
+        <h3 class="section-title">جاهزة تبدأي صفحة جديدة؟</h3>
+        <p class="muted">سجّلي وابدئي أول تحدي يساعدك تلاقي راحتك النفسية.</p>
+        <div class="cta-actions">
+          <button id="signupBtn" class="primary large">سجّلي الآن</button>
+          <button id="darkToggle" class="outline">تفعيل الوضع الداكن</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- LOGIN / SIGNUP MODAL -->
+  <div id="authModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="closeAuth">✕</button>
+      <h3 id="authTitle">تسجيل الدخول</h3>
+      <form id="authForm">
+        <input id="email" type="email" placeholder="البريد الإلكتروني" required />
+        <input id="password" type="password" placeholder="كلمة المرور" required />
+        <div class="modal-actions">
+          <button type="submit" class="primary">دخول</button>
+          <button type="button" id="switchAuth" class="outline">إنشاء حساب جديد</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>
